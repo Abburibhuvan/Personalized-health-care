@@ -1,0 +1,7 @@
+{
+    "best_model_name": "Logistic Regression",
+    "test_accuracy": 0.95875,
+    "test_precision": 0.9595281182301642,
+    "test_recall": 0.95875,
+    "test_f1_score": 0.9587085978014269
+}

@@ -1,0 +1,41 @@
+Disease,Precaution_1,Precaution_2,Precaution_3,Precaution_4
+Malaria,Use insecticide-treated bed nets,Wear long-sleeved clothing and trousers,Apply insect repellent containing DEET,Keep surroundings clean and drain stagnant water
+Dengue,Eliminate standing water around homes,Use mosquito coils or vaporizers,Wear protective clothing,Stay hydrated and rest
+Typhoid,Drink only boiled or bottled water,Wash hands thoroughly with soap before meals,"Eat hot, freshly cooked foods",Avoid raw fruits and vegetables
+Common Cold,Wash hands frequently,Avoid close contact with infected people,Keep warm and rest,Disinfect high-touch surfaces
+Influenza,Get annual influenza vaccine,Wash hands regularly,Cover mouth and nose when coughing,Stay home if feeling sick
+Pneumonia,Get pneumococcal vaccine,Avoid smoking and secondhand smoke,Wash hands frequently,Practice good respiratory hygiene
+Covid-19,Wear high-quality face masks in crowds,Maintain physical distance (6 feet),Keep rooms well-ventilated,Monitor blood oxygen levels frequently
+Asthma,Identify and avoid asthma triggers,Keep quick-relief inhaler handy,Clean home to reduce dust and pollen,Avoid smoking and smoke-filled rooms
+Tuberculosis,Complete the entire course of TB medications,Wear a face mask to prevent transmission,Avoid close contact with others in poorly ventilated areas,Ensure adequate sunlight and ventilation in the patient's room
+Diabetes,Monitor blood glucose levels regularly,Follow a structured low-glycemic diet,Take prescribed diabetes medications daily,Inspect feet daily for cuts or sores
+Hypertension,Reduce daily dietary salt intake,Manage stress through meditation,Limit alcohol consumption,Monitor blood pressure at home regularly
+Migraine,Identify and avoid trigger foods,Maintain a regular sleep schedule,Stay well-hydrated,"Rest in a quiet, dark room during attacks"
+GERD,Avoid lying down immediately after eating,"Eat small, frequent meals",Avoid trigger foods like citrus and chocolate,Elevate the head of your bed
+Peptic Ulcer Disease,Avoid spicy and highly acidic foods,Limit use of NSAIDs like ibuprofen,Avoid alcohol and smoking,Reduce stress levels
+Hepatitis A,Practice strict hand hygiene,Drink boiled or bottled water,Avoid alcohol completely,Get vaccinated against Hepatitis A
+Hepatitis B,Do not share needles or syringes,Practice safe sex,Get vaccinated against HBV,Avoid alcohol to prevent liver strain
+Hepatitis C,Avoid sharing personal items like razors or toothbrushes,Ensure sterile equipment for tattoos/piercings,Avoid alcohol,Monitor liver health periodically
+Hepatitis D,Prevent HBV infection through vaccination,Avoid exposure to blood and body fluids,Avoid alcohol consumption,Undergo regular liver checkups
+Hepatitis E,Drink boiled or purified water,Wash raw vegetables and fruits thoroughly,Ensure meat is thoroughly cooked,Practice good personal sanitation
+Chickenpox,Avoid scratching the itchy blisters,Keep the skin clean and dry,Isolate the patient from high-risk groups,Apply soothing calamine lotion
+Measles,Isolate the infected individual,Administer MMR vaccine to household contacts,Keep eyes shaded from bright light,Maintain hydration
+Mumps,Isolate the patient for at least 5 days,Apply warm or cold compress to swollen jaw,"Drink fluids, but avoid acidic juices",Practice thorough hand washing
+Rubella,Keep away from pregnant women,Get MMR vaccine,Isolate patient to prevent spread,Ensure bed rest
+Gastroenteritis,Hydrate frequently with Oral Rehydration Salts (ORS),Wash hands thoroughly with soap,Avoid solid food for the first few hours,Keep raw and cooked food separate
+Appendicitis,Seek emergency medical evaluation,Do not eat or drink before surgery,Do not use laxatives or heating pads,Avoid taking pain medications before diagnosis
+Urinary Tract Infection,Drink plenty of water daily,Practice good front-to-back hygiene,Urinate immediately after intercourse,Avoid holding urine for long periods
+Rheumatoid Arthritis,Maintain gentle joint movement through low-impact exercises,Apply warm compress to stiff joints,Avoid repetitive joint stress,Maintain a healthy weight
+Osteoarthritis,Maintain a healthy weight to reduce joint load,Avoid high-impact jumping and running,Use supportive cushioned footwear,Perform muscle-strengthening exercises
+Gout,"Avoid foods rich in purines (red meat, seafood)",Stay highly hydrated to flush uric acid,Avoid alcohol (especially beer),Limit high-fructose corn syrup
+Chronic Kidney Disease,Control high blood pressure and blood sugar strictly,"Limit daily protein, sodium, and potassium intake",Avoid over-the-counter NSAIDs like ibuprofen,Quit smoking and maintain healthy weight
+Kidney Stone,Drink plenty of fluids (2-3 liters/day),Limit sodium and animal protein in your diet,"Avoid foods high in oxalates (spinach, nuts)",Stay active to assist in passing the stone
+Hyperthyroidism,Avoid iodine-rich foods like seaweed,Limit caffeine and other stimulants,Ensure adequate calcium intake for bones,Monitor heart rate and weight
+Hypothyroidism,Take thyroid hormone replacement on an empty stomach,Get thyroid levels checked regularly,Keep skin well-moisturized,Maintain a consistent sleep schedule
+Psoriasis,Keep skin well moisturized daily,"Avoid skin injuries (scrapes, cuts)",Manage stress through relaxation techniques,"Avoid cold, dry weather when possible"
+Eczema,Apply thick creams or ointments twice daily,Avoid harsh soaps and detergents,Wear soft cotton fabrics,"Take short, lukewarm baths instead of hot showers"
+Acne,Wash your face twice a day with gentle cleanser,Avoid touching or popping pimples,"Use oil-free, non-comedogenic cosmetics",Keep hair clean and off your face
+Allergy,"Avoid known triggers (pollen, dust mites, pet dander)",Keep windows closed during high-pollen seasons,Use a HEPA air purifier in bedrooms,Wash hands after touching animals
+Bronchitis,Avoid cigarette smoke and air pollutants,"Wear a mask in cold, dry air",Use a cool-mist humidifier in your room,Get plenty of rest and fluids
+Sinusitis,Inhale steam from hot water 2-3 times daily,Use saline nasal sprays or rinses,Apply a warm washcloth to your face,Avoid sudden temperature changes
+Anemia,"Eat a diet rich in iron, folate, and vitamin B12",Consume vitamin C foods alongside iron to boost absorption,Avoid drinking tea or coffee with meals,Take iron supplements as directed
